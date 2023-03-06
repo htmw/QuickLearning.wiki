@@ -99,15 +99,15 @@
 
 <br>
 
-<!--<h3 align="center">Sprint 6/Deliverable 6</h3>
+<h3 align="center">Sprint 6/Deliverable 6</h3>
 <p align="center"><a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
 <a href="" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="">Watch Demo 5 on Youtube</a>
+<a href="https://www.youtube.com/watch?v=7zhNpH00VhY&feature=youtu.be">Watch Demo 5 on Youtube</a>
 
 <br>
 
-<h3 align="center">Sprint 7/Deliverable 7</h3>
+<!--<h3 align="center">Sprint 7/Deliverable 7</h3>
 <p align="center"><a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
 <a href="" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
