@@ -76,8 +76,6 @@
     <td align="center" valign="center">
 <a href="https://code.visualstudio.com/"><img src="https://github.com/htmw/QuickLearning/blob/main/Languages%20and%20Tools/visual%20studio%20code.jpg" height="100" width="100"></a><br>Visual Studio Code<br /></td>
     <td align="center" valign="center">
-<a href="https://github.com/htmw/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" height="100" width="100"></a><br>JIRA<br /> </td>
-    <td align="center" valign="center">
 <a href="https://jira.atlassian.com/"><img src="https://github.com/htmw/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" height="100" width="100"></a><br>JIRA<br /> </td>
     <td align="center" valign="center">
 <a href="https://github.com/"><img src="https://github.com/htmw/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg" height="100" width="100"></a><br>GitHub <br /></td>
