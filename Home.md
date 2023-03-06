@@ -21,7 +21,7 @@
 <table align="center">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpeg" height="300" width="225"><br>Amit Bhayal<br />(<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpg" height="300" width="225"><br>Amit Bhayal<br />(<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" height="300" width="225"><br>Ankush Gurhani<br />(<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
     <td align="center" valign="center">
