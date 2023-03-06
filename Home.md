@@ -78,6 +78,8 @@
     <td align="center" valign="center">
 <a href="https://jira.atlassian.com/"><img src="https://github.com/htmw/QuickLearning/blob/main/Languages%20and%20Tools/jira.jpg" height="100" width="100"></a><br>JIRA<br /> </td>
     <td align="center" valign="center">
+<a href="https://slack.com/"><img src="https://github.com/htmw/QuickLearning/blob/main/Languages%20and%20Tools/slack.jpg" height="100" width="100"></a><br>slack <br /></td>
+    <td align="center" valign="center">
 <a href="https://github.com/"><img src="https://github.com/htmw/QuickLearning/blob/main/Languages%20and%20Tools/github.jpg" height="100" width="100"></a><br>GitHub <br /></td>
 </tbody></table>
 </tr>
