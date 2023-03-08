@@ -101,8 +101,7 @@
 
 <h3 align="center">Sprint 6/Deliverable 6</h3>
 <p align="center"><a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
+<a href="https://docs.google.com/presentation/d/1WREPt4RaToUodKqMKzNKW_sV6C7gRG0Y/edit?usp=share_link&ouid=101131869120927125931&rtpof=true&sd=true">Download Presentation in PowerPoint/.pptx Format</a><br>
 <a href="https://www.youtube.com/watch?v=7zhNpH00VhY&feature=youtu.be">Watch Demo 5 on Youtube</a>
 
 <br>
