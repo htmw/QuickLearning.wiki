@@ -27,7 +27,7 @@
     <td align="center" valign="center">
 <img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Genius%20Machado.jpeg" height="300" width="225"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
   </tr>
-  <tr>
+  <tbody><tr>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Sharanya%20Dave.jpeg" height="300" width="225"><br>Sharanya Dave<br />(<a href="mailto:sd98623n@pace.edu">sd98623n@pace.edu</a>)</td>
     <td align="center" valign="center">
