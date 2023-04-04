@@ -158,7 +158,7 @@
 <td align="center" valign="center"><strong>Sprint 1/Deliverable 1</strong></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Presentation Video</a></td>
 <td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pptx">Deliverable PPT</a></td>
-<td align="center">NA</td>
+<td align="center"><a>NA</a></td>
 <td align="center">02/07/2023</td>
 </tr>
 </tbody>
