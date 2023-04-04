@@ -94,7 +94,7 @@
 <table align="center">
 <thead>
 <tr>
-<th align="center" bgcolor="green"><strong>Sprint/Deliverable Number</strong></th>
+<th align="center"><strong>Sprint/Deliverable Number</strong></th>
 <th align="center"><strong>Watch Presentation on Youtube</th>
 <th align="center"><strong>Download Presentation</th>
 <th align="center">Watch Demo on Youtube<strong></th>
@@ -202,34 +202,26 @@
 <a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%203.jpg" rel="nofollow">Persona 3: Student</a><br>
 <a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%204.jpg" rel="nofollow">Persona 4: Student</a><br>
 
-<!--<h3 align="center">Sprint/Deliverable Burndown Charts</h3>
-<p align="center">
-<a href="" rel="nofollow">Sprint 1/Deliverable 1 Burndown Chart</a><br>
-<a href="" rel="nofollow">Sprint 2/Deliverable 2 Burndown Chart</a><br>
-<a href="" rel="nofollow">Sprint 3/Deliverable 3 Burndown Chart</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Burndown%20Charts/Sprint%204%20Burndown%20Chart.jpg" rel="nofollow">Sprint 4/Deliverable 4 Burndown Chart</a><br>-->
-
 <hr>
 
 <h1 align="center">Project Related Documents & Links</h1>
 
-<h3 align="center">User Stories</h3>
+<!--<h3 align="center">User Stories</h3>
 <p align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/User%20Stories.xlsx">Download User Stories in Excel Sheet/.xlsx Fromat</a><br>
 
-<h3 align="center">Links to Jira & slack</h3>
-<p align="center"><a href="https://quicklearningbybrewingtechs.atlassian.net">BrewingTechnologies on Jira</a><br><br>
-<a href="http://brewingtechnology.slack.com">BrewingTechnologies on Slack</a>
-
-<h3 align="center" >QuickLearning Technical Paper</h3>
-<p align="center">
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Technical%20Paper/QuickLearning%20Technical%20Paper.docx">Download Tech Paper in Word File/.docx Fromat</a> | 
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Technical%20Paper/QuickLearning%20Technical%20Paper.pdf">View/Download Tech Paper in PDF/.pdf Fromat</a>
-
 <h3 align="center">QuickLearning Application Test Cases</h3>
-<p align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Download Test Cases in Excel Sheet/.xlsx Fromat</a><br>
+<p align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Download Test Cases in Excel Sheet/.xlsx Fromat</a><br>-->
 
-<h3 align="center"><a href="https://github.com/BrewingTechnologies">BrewingTechnologies</a>:- Team Working Agreement</h3>
-<p align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf">View/Download Team Working Agreement in PDF/.pdf Fromat</a>
+<table align="center">
+<thead>
+<tr>
+<th align="center"><strong><a href="https://quicklearningbybrewingtechs.atlassian.net/" rel="nofollow">BrewingTechnologies on Jira</a></strong></th>
+<th align="center"><strong><a href="http://brewingtechnology.slack.com/" rel="nofollow">BrewingTechnologies on Slack</a></strong></th>
+<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Technical%20Paper/QuickLearning%20Technical%20Paper.pdf" rel="nofollow">QuickLearning Technical Paper</a></strong></th>
+<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf" rel="nofollow">BrewingTechnologies:- Team Working Agreement</a></strong></th>
+</tr>
+</thead>
+</table>
 
 </p>
 <hr>
