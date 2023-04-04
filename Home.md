@@ -94,7 +94,7 @@
 <table align="center">
 <thead>
 <tr>
-<th align="center"><strong>Sprint/Deliverable Number</strong></th>
+<th align="center" bgcolor="green"><strong>Sprint/Deliverable Number</strong></th>
 <th align="center"><strong>Watch Presentation on Youtube</th>
 <th align="center"><strong>Download Presentation</th>
 <th align="center">Watch Demo on Youtube<strong></th>
