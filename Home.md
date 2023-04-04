@@ -102,7 +102,6 @@
 <h3 align="center">Sprint 6/Deliverable 6</h3>
 <p align="center"><a href="https://www.youtube.com/watch?v=VjcmmJ0Yewk" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%206_Deliverable%206.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
-Note: Download the .pptx file and use Microsoft PowerPoint to view the file, instead of viewing it on the web via Google Slides.<br>
 <a href="https://www.youtube.com/watch?v=7zhNpH00VhY&feature=youtu.be">Watch Demo 5 on Youtube</a>
 
 <br>
