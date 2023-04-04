@@ -159,7 +159,7 @@
 <td align="center"><a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Presentation Video</a></td>
 <td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pptx">Deliverable PPT</a></td>
 <td align="center"><a>NA</a></td>
-<td align="center">02/07/2023</td>
+<td align="center">28/09/2022</td>
 </tr>
 </tbody>
 <tbody>
@@ -168,7 +168,7 @@
 <td align="center"><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Presentation Video</a></td>
 <td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pptx">Deliverable PPT</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Demo Video</a></td>
-<td align="center">03/07/2023</td>
+<td align="center">10/26/2022</td>
 </tr>
 </tbody>
 <tbody>
@@ -177,7 +177,7 @@
 <td align="center"><a href="https://www.youtube.com/watch?v=38wKlUfpBC8" rel="nofollow">Presentation Video</a></td>
 <td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pptx">Deliverable PPT</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=IUJGrvSurVc">Demo Video</a></td>
-<td align="center">04/04/2023</td>
+<td align="center">11/23/2022</td>
 </tr>
 </tbody>
 <tbody>
@@ -186,7 +186,7 @@
 <td align="center"><a href="https://www.youtube.com/watch?v=KORoGHqnxDE" rel="nofollow">Presentation Video</a></td>
 <td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%204_Deliverable%204.pptx">Deliverable PPT</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=9DA5JOJSapo">Demo Video</a></td>
-<td align="center">05/09/2023</td>
+<td align="center">12/21/2022</td>
 </tr>
 </tbody>
 </table>
