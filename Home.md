@@ -91,34 +91,53 @@
 
 <h1 align="center">CS692 - Spring 2023 Presentations (Sprint Reviews)</h1>
 
-<h3 align="center">Sprint 5/Deliverable 5</h3>
-<p align="center"><a href="https://www.youtube.com/watch?v=is6JYRqVoaU" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%205_Deliverable%205.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%205_Deliverable%205.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="https://www.youtube.com/watch?v=9DA5JOJSapo">Watch Demo 4 on Youtube</a>
-
-<br>
-
-<h3 align="center">Sprint 6/Deliverable 6</h3>
-<p align="center"><a href="https://www.youtube.com/watch?v=VjcmmJ0Yewk" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%206_Deliverable%206.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="https://www.youtube.com/watch?v=7zhNpH00VhY&feature=youtu.be">Watch Demo 5 on Youtube</a>
-
-<br>
-
-<h3 align="center">Sprint 7/Deliverable 7</h3>
-<p align="center"><a href="https://www.youtube.com/watch?v=gLwe3MuAxY0" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="https://www.youtube.com/watch?v=iAAGxQ0F_JU">Watch Demo 6 on Youtube</a>
-
-<br>
-
-<!--<h3 align="center">Sprint 8/Deliverable 8</h3>
-<p align="center"><a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="">Watch Final Demo on Youtube</a>
-</p>-->
+<table align="center">
+<thead>
+<tr>
+<th align="center"><strong>Sprint/Deliverable Number</strong></th>
+<th align="center"><strong>Watch Presentation on Youtube</th>
+<th align="center"><strong>Download Presentation</th>
+<th align="center">Watch Demo on Youtube<strong></th>
+<th align="center">Due Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" valign="center"><strong>Sprint 5/Deliverable 5</strong></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=is6JYRqVoaU" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%205_Deliverable%205.pptx">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=9DA5JOJSapo">Demo Video</a></td>
+<td align="center">02/07/2023</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td align="center"><strong>Sprint 6/Deliverable 6</strong></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=VjcmmJ0Yewk" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%206_Deliverable%206.pptx">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=7zhNpH00VhY">Demo Video</a></td>
+<td align="center">03/07/2023</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td align="center"><strong>Sprint 7/Deliverable 7</strong></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=gLwe3MuAxY0" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=iAAGxQ0F_JU">Demo Video</a></td>
+<td align="center">04/04/2023</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td align="center"><strong>Sprint 8/Deliverable 8</strong></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">05/09/2023</td>
+</tr>
+</tbody>
+</table>
 
 <hr>
 
