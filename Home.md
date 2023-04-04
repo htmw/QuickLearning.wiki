@@ -107,15 +107,14 @@ Note: Download the .pptx file and use Microsoft PowerPoint to view the file, ins
 
 <br>
 
-<!--<h3 align="center">Sprint 7/Deliverable 7</h3>
-<p align="center"><a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
+<h3 align="center">Sprint 7/Deliverable 7</h3>
+<p align="center"><a href="https://www.youtube.com/watch?v=gLwe3MuAxY0" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="">Watch Demo 6 on Youtube</a>
+<a href="https://www.youtube.com/watch?v=iAAGxQ0F_JU">Watch Demo 6 on Youtube</a>
 
 <br>
 
-<h3 align="center">Sprint 8/Deliverable 8</h3>
+<!--<h3 align="center">Sprint 8/Deliverable 8</h3>
 <p align="center"><a href="" rel="nofollow">Watch Presentation on Youtube</a><br>
 <a href="">Download Presentation in PowerPoint/.pptx Format</a><br>
 <a href="" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
