@@ -143,35 +143,53 @@
 
 <h1 align="center">CS691 - Fall 2022 Presentations (Sprint Reviews)</h1>
 
-<h3 align="center">Sprint 1/Deliverable 1</h3>
-<p align="center"><a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a>
-
-<br>
-
-<h3 align="center">Sprint 2/Deliverable 2</h3>
-<p align="center"><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="https://www.youtube.com/watch?v=DTecCEeGKV4">Watch Demo 1 on Youtube</a>
-
-<br>
-
-<h3 align="center">Sprint 3/Deliverable 3</h3>
-<p align="center"><a href="https://www.youtube.com/watch?v=38wKlUfpBC8" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Watch Demo 2 on Youtube</a>
-
-<br>
-
-<h3 align="center">Sprint 4/Deliverable 4</h3>
-<p align="center"><a href="https://www.youtube.com/watch?v=KORoGHqnxDE" rel="nofollow">Watch Presentation on Youtube</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%204_Deliverable%204.pptx">Download Presentation in PowerPoint/.pptx Format</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%204_Deliverable%204.pdf" rel="nofollow">View/Download Presentation in PDF/.pdf Format</a><br>
-<a href="https://www.youtube.com/watch?v=IUJGrvSurVc">Watch Demo 3 on Youtube</a><br>
-</p>
+<table align="center">
+<thead>
+<tr>
+<th align="center"><strong>Sprint/Deliverable Number</strong></th>
+<th align="center"><strong>Watch Presentation on Youtube</th>
+<th align="center"><strong>Download Presentation</th>
+<th align="center">Watch Demo on Youtube<strong></th>
+<th align="center">Due Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" valign="center"><strong>Sprint 1/Deliverable 1</strong></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pptx">Deliverable PPT</a></td>
+<td align="center"></td>
+<td align="center">02/07/2023</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td align="center"><strong>Sprint 2/Deliverable 2</strong></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=CBZZxj2tDic" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%202_Deliverable%202.pptx">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=MOq3ZYVkcCg">Demo Video</a></td>
+<td align="center">03/07/2023</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td align="center"><strong>Sprint 3/Deliverable 3</strong></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=38wKlUfpBC8" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%203_Deliverable%203.pptx">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=IUJGrvSurVc">Demo Video</a></td>
+<td align="center">04/04/2023</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td align="center"><strong>Sprint 4/Deliverable 4</strong></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=KORoGHqnxDE" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%204_Deliverable%204.pptx">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=9DA5JOJSapo">Demo Video</a></td>
+<td align="center">05/09/2023</td>
+</tr>
+</tbody>
+</table>
 
 <hr>
 
