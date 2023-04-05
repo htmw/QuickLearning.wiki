@@ -144,9 +144,9 @@ In addition, Node JS is used for testing the database, which is implemented usin
 <tbody>
 <tr>
 <td align="center">Sprint 8/Deliverable 8</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">In Progress...</td>
+<td align="center">In Progress...</td>
+<td align="center">In Progress...</td>
 <td align="center">05/09/2023</td>
 </tr>
 </tbody>
