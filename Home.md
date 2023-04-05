@@ -21,19 +21,19 @@
 <table align="center">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpg" height="300" width="225"><br>Amit Bhayal<br />(<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpg" height="250" width="175"><br>Amit Bhayal<br />(<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" height="300" width="225"><br>Ankush Gurhani<br />(<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" height="250" width="175"><br>Ankush Gurhani<br />(<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Genius%20Machado.jpeg" height="300" width="225"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Genius%20Machado.jpeg" height="250" width="175"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
   </tr>
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Sharanya%20Dave.jpeg" height="300" width="225"><br>Sharanya Dave<br />(<a href="mailto:sd98623n@pace.edu">sd98623n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Sharanya%20Dave.jpeg" height="250" width="175"><br>Sharanya Dave<br />(<a href="mailto:sd98623n@pace.edu">sd98623n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Sravani%20Eata.jpeg" height="300" width="225"><br>Sravani Eata <br />(<a href="mailto:se59820n@pace.edu">se59820n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Sravani%20Eata.jpeg" height="250" width="175"><br>Sravani Eata <br />(<a href="mailto:se59820n@pace.edu">se59820n@pace.edu</a>)</td>
 <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Usha%20Tirumalasetty.jpeg" height="300" width="225"><br>Usha Tirumalasetty <br />(<a href="mailto:ut47091n@pace.edu">ut47091n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Usha%20Tirumalasetty.jpeg" height="250" width="175"><br>Usha Tirumalasetty <br />(<a href="mailto:ut47091n@pace.edu">ut47091n@pace.edu</a>)</td>
   </tr>
 </tbody></table>
 
