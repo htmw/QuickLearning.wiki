@@ -134,7 +134,7 @@ In addition, Node JS is used for testing the database, which is implemented usin
 <tr>
 <td align="center">Sprint 7/Deliverable 7</td>
 <td align="center"><a href="https://www.youtube.com/watch?v=gLwe3MuAxY0" rel="nofollow">Presentation Video</a></td>
-<td align="center"><a href="">Deliverable PPT</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%207_Deliverable%207.pptx">Deliverable PPT</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=iAAGxQ0F_JU">Demo Video</a></td>
 <td align="center">04/04/2023</td>
 </tr>
