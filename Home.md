@@ -6,7 +6,7 @@
 
 <h1 align="center">Design</h1>
 
-* The platform has a frontend implemented using two technologies, ReactJs and PHP, which enable users to view their courses and portal on both the website and mobile application.
+* QuickLearning, an educational platform. The platform has a frontend implemented using two technologies, ReactJs and PHP, which enable users to view their courses and portal on both the website and mobile application.
 * ReactJs is a JavaScript library for building user interfaces, and PHP is a server-side scripting language primarily used for web development. Together, they provide a responsive and interactive user experience that can be accessed on various devices.
 
 * On the other hand, the backend of QuickLearning is developed using Java, which is a popular programming language for building large-scale enterprise applications. Java provides a robust and secure platform that supports high-performance computing and scalability.
