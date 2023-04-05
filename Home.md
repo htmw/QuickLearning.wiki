@@ -5,7 +5,15 @@
 <hr>
 
 <h1 align="center">Design</h1>
-<p  align="center">The frontend of QuickLearning is implemented using ReactJs & PHP. So that the user can view their courses/portal using the website as well as the mobile application. For backend we are using java, and for testing Node JS and the Database we are using testing Mongo DB, MySQL and apache.
+
+* The platform has a frontend implemented using two technologies, ReactJs and PHP, which enable users to view their courses and portal on both the website and mobile application.
+* ReactJs is a JavaScript library for building user interfaces, and PHP is a server-side scripting language primarily used for web development. Together, they provide a responsive and interactive user experience that can be accessed on various devices.
+
+* On the other hand, the backend of QuickLearning is developed using Java, which is a popular programming language for building large-scale enterprise applications. Java provides a robust and secure platform that supports high-performance computing and scalability.
+
+* In addition, Node JS is used for testing the database, which is implemented using two different database management systems, namely MongoDB and MySQL. MongoDB is a NoSQL database that provides a flexible schema design and high scalability, while MySQL is a traditional relational database that provides high data integrity and ACID compliance. The Apache web server is also used to serve the web pages and to handle HTTP requests from clients.
+
+* Overall, the technology stack used in the development of QuickLearning aims to provide a seamless and efficient learning experience to its users.
 
 <hr>
 
