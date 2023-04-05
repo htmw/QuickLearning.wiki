@@ -23,7 +23,7 @@
     <td align="center" valign="center">
 <img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Amit%20Bhayal.jpg" height="250" width="200"><br>Amit Bhayal<br />(<a href="mailto:ab43924N@pace.edu">ab43924n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" height="200" width="200"><br>Ankush Gurhani<br />(<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" height="250" width="200"><br>Ankush Gurhani<br />(<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Genius%20Machado.jpeg" height="250" width="200"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
   </tr>
