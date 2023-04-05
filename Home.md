@@ -193,14 +193,18 @@
 
 <hr>
 
-<h1 align="center">Project Related Artifacts</h1>
+<h1 align="center">Product Personas</h1>
 
-<h3 align="center">Product Personas</h3>
-<p align="center">
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%201.jpg" rel="nofollow">Persona 1: Admin/Principal</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%202.jpg" rel="nofollow">Persona 2: Teacher</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%203.jpg" rel="nofollow">Persona 3: Student</a><br>
-<a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%204.jpg" rel="nofollow">Persona 4: Student</a><br>
+<table align="center">
+<thead>
+<tr>
+<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%201.jpg" rel="nofollow">Persona 1: Admin/Principal</a></strong></th>
+<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%202.jpg">Persona 2: Teacher</a></strong></th>
+<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%203.jpg" rel="nofollow">Persona 3: Student</a></strong></th>
+<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%204.jpg" rel="nofollow">Persona 4: Student</a></strong></th>
+</tr>
+</thead>
+</table>
 
 <hr>
 
