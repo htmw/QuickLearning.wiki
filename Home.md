@@ -210,21 +210,6 @@ In addition, Node JS is used for testing the database, which is implemented usin
 
 <hr>
 
-<h1 align="center">Product Personas</h1>
-
-<table align="center">
-<tr><thead>
-<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%201.jpg" rel="nofollow">Persona 1: Admin/Principal</a></strong></th>
-<tr><thead>
-<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%202.jpg">Persona 2: Teacher</a></strong></th>
-<tr><thead>
-<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%203.jpg" rel="nofollow">Persona 3: Student</a></strong></th>
-<tr><thead>
-<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%204.jpg" rel="nofollow">Persona 4: Student</a></strong></th>
-</table>
-
-<hr>
-
 <h1 align="center">Project Related Documents & Links</h1>
 
 <!--<h3 align="center">User Stories</h3>
@@ -239,7 +224,7 @@ In addition, Node JS is used for testing the database, which is implemented usin
 <tr><thead>
 <th align="center"><strong><a href="http://brewingtechnology.slack.com/" rel="nofollow">BrewingTechnologies on Slack</a></strong></th>
 <tr><thead>
-<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Technical%20Paper/QuickLearning%20Technical%20Paper.pdf" rel="nofollow">QuickLearning Technical Paper</a></strong></th>
+<th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Technical%20Paper/QuickLearning%20Technical%20Paper.pdf" rel="nofollow">QuickLearning:- Technical Paper</a></strong></th>
 <tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf" rel="nofollow">BrewingTechnologies:- Team Working Agreement</a></strong></th>
 </table>
