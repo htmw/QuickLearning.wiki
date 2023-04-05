@@ -196,14 +196,14 @@
 <h1 align="center">Product Personas</h1>
 
 <table align="center">
-<thead>
-<tr>
+<tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%201.jpg" rel="nofollow">Persona 1: Admin/Principal</a></strong></th>
+<tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%202.jpg">Persona 2: Teacher</a></strong></th>
+<tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%203.jpg" rel="nofollow">Persona 3: Student</a></strong></th>
+<tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Personas/Persona%204.jpg" rel="nofollow">Persona 4: Student</a></strong></th>
-</tr>
-</thead>
 </table>
 
 <hr>
@@ -217,14 +217,14 @@
 <p align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Test%20Cases%20%26%20User%20Stories/Test%20Cases.xlsx">Download Test Cases in Excel Sheet/.xlsx Fromat</a><br>-->
 
 <table align="center">
-<thead>
-<tr>
+<tr><thead>
 <th align="center"><strong><a href="https://quicklearningbybrewingtechs.atlassian.net/" rel="nofollow">BrewingTechnologies on Jira</a></strong></th>
+<tr><thead>
 <th align="center"><strong><a href="http://brewingtechnology.slack.com/" rel="nofollow">BrewingTechnologies on Slack</a></strong></th>
+<tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Technical%20Paper/QuickLearning%20Technical%20Paper.pdf" rel="nofollow">QuickLearning Technical Paper</a></strong></th>
+<tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf" rel="nofollow">BrewingTechnologies:- Team Working Agreement</a></strong></th>
-</tr>
-</thead>
 </table>
 
 </p>
