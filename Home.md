@@ -173,7 +173,7 @@ In addition, Node JS is used for testing the database, which is implemented usin
 <td align="center"><a href="https://www.youtube.com/watch?v=A3DxvCDOWlw" rel="nofollow">Presentation Video</a></td>
 <td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%201_Deliverable%201.pptx">Deliverable PPT</a></td>
 <td align="center"><a>NA</a></td>
-<td align="center">28/09/2022</td>
+<td align="center">09/28/2022</td>
 </tr>
 </tbody>
 
