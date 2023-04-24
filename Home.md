@@ -35,7 +35,7 @@ In addition, Node JS is used for testing the database, which is implemented usin
     <td align="center" valign="center">
 <img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Ankush%20Rajesh%20Gurhani.jpeg" height="275" width="200"><br>Ankush Gurhani<br />(<a href="mailto:ag75837n@pace.edu">ag75837n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Genius%20Machado.jpeg" height="275" width="200"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/QuickLearning/blob/main/Team%20Members/Genius%20Machado.jpg" height="275" width="200"><br>Genius Machado <br />(<a href="mailto:gm79361n@pace.edu">gm79361n@pace.edu</a>)</td>
   </tr>
   <tbody><tr>
     <td align="center" valign="center">
