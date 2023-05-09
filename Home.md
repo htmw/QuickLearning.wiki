@@ -99,62 +99,6 @@ In addition, Node JS is used for testing the database, which is implemented usin
 
 <hr>
 
-<h1 align="center">CS692 - Spring 2023 Presentations (Sprint Reviews)</h1>
-
-<table align="center">
-
-<thead>
-<th align="center"><u><b>Sprint/Deliverable Number</th>
-<th align="center"><u><b>Watch Presentation on Youtube</th>
-<th align="center"><u><b>Download Presentation</th>
-<th align="center"><u><b>Watch Demo on Youtube</th>
-<th align="center"><u><b>Due Date</th>
-</thead>
-
-<tbody>
-<tr>
-<td align="center" valign="center">Sprint 5/Deliverable 5</td>
-<td align="center"><a href="https://www.youtube.com/watch?v=is6JYRqVoaU" rel="nofollow">Presentation Video</a></td>
-<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%205_Deliverable%205.pptx">Deliverable PPT</a></td>
-<td align="center"><a href="https://www.youtube.com/watch?v=9DA5JOJSapo">Demo Video</a></td>
-<td align="center">02/07/2023</td>
-</tr>
-</tbody>
-
-<tbody>
-<tr>
-<td align="center">Sprint 6/Deliverable 6</td>
-<td align="center"><a href="https://www.youtube.com/watch?v=VjcmmJ0Yewk" rel="nofollow">Presentation Video</a></td>
-<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%206_Deliverable%206.pptx">Deliverable PPT</a></td>
-<td align="center"><a href="https://www.youtube.com/watch?v=7zhNpH00VhY">Demo Video</a></td>
-<td align="center">03/07/2023</td>
-</tr>
-</tbody>
-
-<tbody>
-<tr>
-<td align="center">Sprint 7/Deliverable 7</td>
-<td align="center"><a href="https://www.youtube.com/watch?v=gLwe3MuAxY0" rel="nofollow">Presentation Video</a></td>
-<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%207_Deliverable%207.pptx">Deliverable PPT</a></td>
-<td align="center"><a href="https://www.youtube.com/watch?v=iAAGxQ0F_JU">Demo Video</a></td>
-<td align="center">04/04/2023</td>
-</tr>
-</tbody>
-
-<tbody>
-<tr>
-<td align="center">Sprint 8/Deliverable 8</td>
-<td align="center">In Progress...</td>
-<td align="center">In Progress...</td>
-<td align="center">In Progress...</td>
-<td align="center">05/09/2023</td>
-</tr>
-</tbody>
-
-</table>
-
-<hr>
-
 <h1 align="center">CS691 - Fall 2022 Presentations (Sprint Reviews)</h1>
 
 <table align="center">
@@ -204,6 +148,62 @@ In addition, Node JS is used for testing the database, which is implemented usin
 <td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%204_Deliverable%204.pptx">Deliverable PPT</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=IUJGrvSurVc">Demo Video</a></td>
 <td align="center">12/21/2022</td>
+</tr>
+</tbody>
+
+</table>
+
+<hr>
+
+<h1 align="center">CS692 - Spring 2023 Presentations (Sprint Reviews)</h1>
+
+<table align="center">
+
+<thead>
+<th align="center"><u><b>Sprint/Deliverable Number</th>
+<th align="center"><u><b>Watch Presentation on Youtube</th>
+<th align="center"><u><b>Download Presentation</th>
+<th align="center"><u><b>Watch Demo on Youtube</th>
+<th align="center"><u><b>Due Date</th>
+</thead>
+
+<tbody>
+<tr>
+<td align="center" valign="center">Sprint 5/Deliverable 5</td>
+<td align="center"><a href="https://www.youtube.com/watch?v=is6JYRqVoaU" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%205_Deliverable%205.pptx">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=9DA5JOJSapo">Demo Video</a></td>
+<td align="center">02/07/2023</td>
+</tr>
+</tbody>
+
+<tbody>
+<tr>
+<td align="center">Sprint 6/Deliverable 6</td>
+<td align="center"><a href="https://www.youtube.com/watch?v=VjcmmJ0Yewk" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%206_Deliverable%206.pptx">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=7zhNpH00VhY">Demo Video</a></td>
+<td align="center">03/07/2023</td>
+</tr>
+</tbody>
+
+<tbody>
+<tr>
+<td align="center">Sprint 7/Deliverable 7</td>
+<td align="center"><a href="https://www.youtube.com/watch?v=gLwe3MuAxY0" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Presentations%20(Sprint%20Reviews)/Sprint%207_Deliverable%207.pptx">Deliverable PPT</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=iAAGxQ0F_JU">Demo Video</a></td>
+<td align="center">04/04/2023</td>
+</tr>
+</tbody>
+
+<tbody>
+<tr>
+<td align="center">Sprint 8/Deliverable 8</td>
+<td align="center"><a href="" rel="nofollow">Presentation Video</a></td>
+<td align="center"><a href="">Deliverable PPT</a></td>
+<td align="center"><a href="">Demo Video</a></td>
+<td align="center">05/09/2023</td>
 </tr>
 </tbody>
 
