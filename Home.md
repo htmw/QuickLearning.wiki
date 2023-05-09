@@ -227,6 +227,8 @@ In addition, Node JS is used for testing the database, which is implemented usin
 <tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Technical%20Paper/QuickLearning%20Technical%20Paper.pdf" rel="nofollow">QuickLearning:- Technical Paper</a></strong></th>
 <tr><thead>
+<th align="center"><strong><a href="" rel="nofollow">QuickLearning:- Deployment Manual</a></strong></th>
+<tr><thead>
 <th align="center"><strong><a href="https://github.com/htmw/QuickLearning/blob/main/Documents/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf" rel="nofollow">BrewingTechnologies:- Team Working Agreement</a></strong></th>
 </table>
 
